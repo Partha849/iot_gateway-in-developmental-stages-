@@ -1,0 +1,90 @@
+version: "3.8"
+
+services:
+  mqtt-broker:
+    image: eclipse-mosquitto
+    container_name: mqtt-broker
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_log:/mosquitto/log
+    networks:
+      - iot-net
+
+  db:
+    image: postgres
+    container_name: db
+    environment:
+      POSTGRES_USER: iotuser
+      POSTGRES_PASSWORD: iotpass
+      POSTGRES_DB: iotdata
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - iot-net
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@iot.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    networks:
+      - iot-net
+
+  pg-to-adafruit:
+    build: ./pg_to_adafruit
+    container_name: pg-to-adafruit
+    env_file:
+      - ./pg_to_adafruit/.env
+    depends_on:
+      - db
+    networks:
+      - iot-net
+
+  adapter-runner:
+    build: ./adapters
+    container_name: adapter-runner
+    volumes:
+      - ./adapters:/app
+    networks:
+      - iot-net
+    depends_on:
+      - mqtt-broker
+      - db
+
+  visualizer:
+    build: ./visualizer
+    container_name: visualizer
+    ports:
+      - "5000:5000"
+    networks:
+      - iot-net
+    depends_on:
+      - db
+
+  rest-api:
+    build: ./api
+    container_name: rest-api
+    ports:
+      - "5001:5001"
+    depends_on:
+      - db
+    networks:
+      - iot-net
+
+volumes:
+  mosquitto_data:
+  mosquitto_log:
+  pgdata:
+
+networks:
+  iot-net:

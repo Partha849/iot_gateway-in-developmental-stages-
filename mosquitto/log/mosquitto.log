@@ -1,0 +1,475 @@
+1747921622: mosquitto version 2.0.21 starting
+1747921622: Config loaded from /mosquitto/config/mosquitto.conf.
+1747921622: Opening ipv4 listen socket on port 1883.
+1747921622: Opening ipv6 listen socket on port 1883.
+1747921622: mosquitto version 2.0.21 running
+1747921660: New connection from 172.21.0.1:52754 on port 1883.
+1747921660: New client connected from 172.21.0.1:52754 as auto-2EEC79A9-AD02-776B-6CDF-00086114D677 (p2, c1, k60).
+1747921660: Client auto-2EEC79A9-AD02-776B-6CDF-00086114D677 disconnected.
+1747921677: New connection from 172.21.0.1:36024 on port 1883.
+1747921677: New client connected from 172.21.0.1:36024 as auto-DEBDE07C-4089-F645-75E0-5193C5ED84B0 (p2, c1, k60).
+1747921694: New connection from 172.21.0.1:50536 on port 1883.
+1747921694: New client connected from 172.21.0.1:50536 as auto-68080E42-4903-30A6-B801-A3D58381EB25 (p2, c1, k60).
+1747921694: Client auto-68080E42-4903-30A6-B801-A3D58381EB25 disconnected.
+1747921711: Client auto-DEBDE07C-4089-F645-75E0-5193C5ED84B0 closed its connection.
+1747921722: mosquitto version 2.0.21 terminating
+1747921722: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748261071: mosquitto version 2.0.21 starting
+1748261071: Config loaded from /mosquitto/config/mosquitto.conf.
+1748261071: Opening ipv4 listen socket on port 1883.
+1748261071: Opening ipv6 listen socket on port 1883.
+1748261071: mosquitto version 2.0.21 running
+1748261142: New connection from 172.21.0.1:51038 on port 1883.
+1748261142: New client connected from 172.21.0.1:51038 as auto-86FCED26-617E-ACD0-9BF6-12A485E2A4EB (p2, c1, k60).
+1748261163: New connection from 172.21.0.1:33686 on port 1883.
+1748261163: New client connected from 172.21.0.1:33686 as auto-E8059B5F-A26B-9A61-17D5-4C245BCC2C80 (p2, c1, k60).
+1748261163: Client auto-E8059B5F-A26B-9A61-17D5-4C245BCC2C80 disconnected.
+1748261207: Client auto-86FCED26-617E-ACD0-9BF6-12A485E2A4EB closed its connection.
+1748261221: New connection from 172.21.0.1:39936 on port 1883.
+1748261221: New client connected from 172.21.0.1:39936 as auto-04F73D56-508D-3CE1-B682-F88A8521B18C (p2, c1, k60).
+1748261282: mosquitto version 2.0.21 terminating
+1748261282: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748262717: mosquitto version 2.0.21 starting
+1748262717: Config loaded from /mosquitto/config/mosquitto.conf.
+1748262717: Opening ipv4 listen socket on port 1883.
+1748262717: Opening ipv6 listen socket on port 1883.
+1748262717: mosquitto version 2.0.21 running
+1748263390: mosquitto version 2.0.21 terminating
+1748263390: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748263511: mosquitto version 2.0.21 starting
+1748263511: Config loaded from /mosquitto/config/mosquitto.conf.
+1748263511: Opening ipv4 listen socket on port 1883.
+1748263511: Opening ipv6 listen socket on port 1883.
+1748263511: mosquitto version 2.0.21 running
+1748263542: New connection from 172.21.0.1:50680 on port 1883.
+1748263542: New client connected from 172.21.0.1:50680 as auto-F5E80AC2-2151-FA68-5800-F92A13A9D07D (p2, c1, k60).
+1748263552: New connection from 172.21.0.1:40516 on port 1883.
+1748263552: New client connected from 172.21.0.1:40516 as auto-B776795C-46F6-9A92-E129-1A8D81B8A543 (p2, c1, k60).
+1748263552: Client auto-B776795C-46F6-9A92-E129-1A8D81B8A543 disconnected.
+1748263564: Client auto-F5E80AC2-2151-FA68-5800-F92A13A9D07D closed its connection.
+1748263579: New connection from 172.21.0.1:55324 on port 1883.
+1748263579: New client connected from 172.21.0.1:55324 as auto-13FD766B-C646-7CA2-25A6-3FE88C568AA4 (p2, c1, k60).
+1748264534: mosquitto version 2.0.21 terminating
+1748264534: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748264548: mosquitto version 2.0.21 starting
+1748264548: Config loaded from /mosquitto/config/mosquitto.conf.
+1748264548: Opening ipv4 listen socket on port 1883.
+1748264548: Opening ipv6 listen socket on port 1883.
+1748264548: mosquitto version 2.0.21 running
+1748264548: New connection from 172.20.0.1:58778 on port 1883.
+1748264548: New client connected from 172.20.0.1:58778 as auto-DE0304A0-73A4-1203-DAA5-3A1DA1FC37AD (p2, c1, k60).
+1748264622: mosquitto version 2.0.21 terminating
+1748264622: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748264843: mosquitto version 2.0.21 starting
+1748264843: Config loaded from /mosquitto/config/mosquitto.conf.
+1748264843: Opening ipv4 listen socket on port 1883.
+1748264843: Opening ipv6 listen socket on port 1883.
+1748264843: mosquitto version 2.0.21 running
+1748264894: New connection from 172.20.0.1:58764 on port 1883.
+1748264894: New client connected from 172.20.0.1:58764 as auto-D3DD3DF7-5966-E9EB-1A51-3BD2502C2438 (p2, c1, k60).
+1748265467: mosquitto version 2.0.21 terminating
+1748265467: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748265608: mosquitto version 2.0.21 starting
+1748265608: Config loaded from /mosquitto/config/mosquitto.conf.
+1748265608: Opening ipv4 listen socket on port 1883.
+1748265608: Opening ipv6 listen socket on port 1883.
+1748265608: mosquitto version 2.0.21 running
+1748265618: New connection from 172.20.0.1:41120 on port 1883.
+1748265618: New client connected from 172.20.0.1:41120 as auto-6852E6F6-CB29-C2D9-DA89-9FD593294292 (p2, c1, k60).
+1748265659: Client auto-6852E6F6-CB29-C2D9-DA89-9FD593294292 closed its connection.
+1748265695: New connection from 172.20.0.1:47226 on port 1883.
+1748265695: New client connected from 172.20.0.1:47226 as auto-BE0BA905-7E46-5C06-3C2E-558DFB8A014C (p2, c1, k60).
+1748265704: New connection from 172.20.0.1:55868 on port 1883.
+1748265704: New client connected from 172.20.0.1:55868 as auto-A09E833D-E194-FCA2-962A-4CAE27BD2C19 (p2, c1, k60).
+1748265704: Client auto-A09E833D-E194-FCA2-962A-4CAE27BD2C19 disconnected.
+1748266136: mosquitto version 2.0.21 starting
+1748266136: Config loaded from /mosquitto/config/mosquitto.conf.
+1748266136: Opening ipv4 listen socket on port 1883.
+1748266136: Opening ipv6 listen socket on port 1883.
+1748266136: mosquitto version 2.0.21 running
+1748266159: New connection from 172.20.0.1:45384 on port 1883.
+1748266159: New client connected from 172.20.0.1:45384 as auto-F3B93947-12C2-4FD4-F8E1-A5232BE29756 (p2, c1, k60).
+1748266640: mosquitto version 2.0.21 starting
+1748266640: Config loaded from /mosquitto/config/mosquitto.conf.
+1748266640: Opening ipv4 listen socket on port 1883.
+1748266640: Opening ipv6 listen socket on port 1883.
+1748266640: mosquitto version 2.0.21 running
+1748266788: mosquitto version 2.0.21 terminating
+1748266788: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748266878: mosquitto version 2.0.21 starting
+1748266878: Config loaded from /mosquitto/config/mosquitto.conf.
+1748266878: Opening ipv4 listen socket on port 1883.
+1748266878: Opening ipv6 listen socket on port 1883.
+1748266878: mosquitto version 2.0.21 running
+1748266925: New connection from 172.19.0.1:47126 on port 1883.
+1748266925: New client connected from 172.19.0.1:47126 as auto-B0CBBFB8-4D2E-5367-71E2-13E7A9B5C87D (p2, c1, k60).
+1748266941: New connection from 172.19.0.1:36514 on port 1883.
+1748266941: New client connected from 172.19.0.1:36514 as auto-7422D1D5-D78A-6A59-E663-30DF433B9CFF (p2, c1, k60).
+1748266941: Client auto-7422D1D5-D78A-6A59-E663-30DF433B9CFF disconnected.
+1748266992: New connection from 172.19.0.1:33904 on port 1883.
+1748266992: New client connected from 172.19.0.1:33904 as auto-3CBAD6E3-CB53-CA34-9469-A73F61E519B2 (p2, c1, k60).
+1748266992: Client auto-3CBAD6E3-CB53-CA34-9469-A73F61E519B2 disconnected.
+1748267159: mosquitto version 2.0.21 terminating
+1748267159: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748267402: mosquitto version 2.0.21 starting
+1748267402: Config loaded from /mosquitto/config/mosquitto.conf.
+1748267402: Opening ipv4 listen socket on port 1883.
+1748267402: Opening ipv6 listen socket on port 1883.
+1748267402: mosquitto version 2.0.21 running
+1748267434: New connection from 172.19.0.1:35424 on port 1883.
+1748267434: New client connected from 172.19.0.1:35424 as auto-7378859C-D11D-2B2B-CCB8-642CE4534C69 (p2, c1, k60).
+1748267462: mosquitto version 2.0.21 terminating
+1748267462: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748267567: mosquitto version 2.0.21 starting
+1748267567: Config loaded from /mosquitto/config/mosquitto.conf.
+1748267567: Opening ipv4 listen socket on port 1883.
+1748267567: Opening ipv6 listen socket on port 1883.
+1748267567: mosquitto version 2.0.21 running
+1748267610: New connection from 172.19.0.1:53970 on port 1883.
+1748267610: New client connected from 172.19.0.1:53970 as auto-BE77D295-79ED-ACE3-9276-95284A57D42A (p2, c1, k60).
+1748267614: mosquitto version 2.0.21 terminating
+1748267614: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748335761: mosquitto version 2.0.21 starting
+1748335761: Config loaded from /mosquitto/config/mosquitto.conf.
+1748335761: Opening ipv4 listen socket on port 1883.
+1748335761: Opening ipv6 listen socket on port 1883.
+1748335761: mosquitto version 2.0.21 running
+1748335817: mosquitto version 2.0.21 terminating
+1748335817: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748335819: mosquitto version 2.0.21 starting
+1748335819: Config loaded from /mosquitto/config/mosquitto.conf.
+1748335819: Opening ipv4 listen socket on port 1883.
+1748335819: Opening ipv6 listen socket on port 1883.
+1748335819: mosquitto version 2.0.21 running
+1748335963: mosquitto version 2.0.21 terminating
+1748335963: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748336000: mosquitto version 2.0.21 starting
+1748336000: Config loaded from /mosquitto/config/mosquitto.conf.
+1748336000: Opening ipv4 listen socket on port 1883.
+1748336000: Opening ipv6 listen socket on port 1883.
+1748336000: mosquitto version 2.0.21 running
+1748336041: mosquitto version 2.0.21 terminating
+1748336041: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748336464: mosquitto version 2.0.21 starting
+1748336464: Config loaded from /mosquitto/config/mosquitto.conf.
+1748336464: Opening ipv4 listen socket on port 1883.
+1748336464: Opening ipv6 listen socket on port 1883.
+1748336464: mosquitto version 2.0.21 running
+1748336499: mosquitto version 2.0.21 terminating
+1748336499: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748336721: mosquitto version 2.0.21 starting
+1748336721: Config loaded from /mosquitto/config/mosquitto.conf.
+1748336721: Opening ipv4 listen socket on port 1883.
+1748336721: Opening ipv6 listen socket on port 1883.
+1748336721: mosquitto version 2.0.21 running
+1748336886: mosquitto version 2.0.21 terminating
+1748336886: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748336932: mosquitto version 2.0.21 starting
+1748336932: Config loaded from /mosquitto/config/mosquitto.conf.
+1748336932: Opening ipv4 listen socket on port 1883.
+1748336932: Opening ipv6 listen socket on port 1883.
+1748336932: mosquitto version 2.0.21 running
+1748336932: New connection from 172.19.0.1:49686 on port 1883.
+1748336932: New client connected from 172.19.0.1:49686 as auto-E4117279-DCCB-2C08-A69C-40580D605DFE (p2, c1, k60).
+1748337088: New connection from 172.19.0.1:58538 on port 1883.
+1748337088: New client connected from 172.19.0.1:58538 as auto-A0D3145E-F90F-D90F-62C1-47BBDFB4D0EF (p2, c1, k60).
+1748337108: New connection from 172.19.0.1:37622 on port 1883.
+1748337108: New client connected from 172.19.0.1:37622 as auto-7A66BBC5-5A21-C738-7878-CEC11D16CBD9 (p2, c1, k60).
+1748337108: Client auto-7A66BBC5-5A21-C738-7878-CEC11D16CBD9 disconnected.
+1748338120: Client auto-E4117279-DCCB-2C08-A69C-40580D605DFE has exceeded timeout, disconnecting.
+1748338120: Client auto-A0D3145E-F90F-D90F-62C1-47BBDFB4D0EF has exceeded timeout, disconnecting.
+1748338121: New connection from 172.19.0.1:54402 on port 1883.
+1748338121: New client connected from 172.19.0.1:54402 as auto-7A279E6F-FA12-A4FB-DDBB-9034CD784996 (p2, c1, k60).
+1748338121: New connection from 172.19.0.1:54408 on port 1883.
+1748338121: New client connected from 172.19.0.1:54408 as auto-C3D6512F-DCC3-955F-B68C-EA2E9BB8EDB4 (p2, c1, k60).
+1748338169: Client auto-C3D6512F-DCC3-955F-B68C-EA2E9BB8EDB4 closed its connection.
+1748338170: mosquitto version 2.0.21 terminating
+1748338170: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748339358: mosquitto version 2.0.21 starting
+1748339358: Config loaded from /mosquitto/config/mosquitto.conf.
+1748339358: Opening ipv4 listen socket on port 1883.
+1748339358: Opening ipv6 listen socket on port 1883.
+1748339358: mosquitto version 2.0.21 running
+1748339359: New connection from 172.19.0.1:44498 on port 1883.
+1748339359: New client connected from 172.19.0.1:44498 as auto-C281FC17-05CA-1728-6FB5-6CEAB55555C4 (p2, c1, k60).
+1748339433: New connection from 172.19.0.1:53812 on port 1883.
+1748339433: New client connected from 172.19.0.1:53812 as auto-A8C79951-47D9-44AC-E921-D9984B4CD6F6 (p2, c1, k60).
+1748339433: Client auto-A8C79951-47D9-44AC-E921-D9984B4CD6F6 disconnected.
+1748339441: New connection from 172.19.0.1:36252 on port 1883.
+1748339441: New client connected from 172.19.0.1:36252 as auto-39186238-EAC3-4D5E-9F8D-E6C0A1083B98 (p2, c1, k60).
+1748340985: Client auto-39186238-EAC3-4D5E-9F8D-E6C0A1083B98 closed its connection.
+1748341099: Client auto-C281FC17-05CA-1728-6FB5-6CEAB55555C4 closed its connection.
+1748341099: mosquitto version 2.0.21 terminating
+1748341099: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748347858: mosquitto version 2.0.21 starting
+1748347858: Config loaded from /mosquitto/config/mosquitto.conf.
+1748347858: Opening ipv4 listen socket on port 1883.
+1748347858: Opening ipv6 listen socket on port 1883.
+1748347858: mosquitto version 2.0.21 running
+1748347859: New connection from 172.19.0.1:38024 on port 1883.
+1748347859: New client connected from 172.19.0.1:38024 as auto-F07E2098-BE63-A001-78A5-F1449098ACCB (p2, c1, k60).
+1748347884: Client auto-F07E2098-BE63-A001-78A5-F1449098ACCB closed its connection.
+1748347884: mosquitto version 2.0.21 terminating
+1748347884: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748350335: mosquitto version 2.0.21 starting
+1748350335: Config loaded from /mosquitto/config/mosquitto.conf.
+1748350335: Opening ipv4 listen socket on port 1883.
+1748350335: Opening ipv6 listen socket on port 1883.
+1748350335: mosquitto version 2.0.21 running
+1748350336: New connection from 172.19.0.1:52694 on port 1883.
+1748350336: New client connected from 172.19.0.1:52694 as auto-EB7A2404-FDD7-4FDE-5B40-B1A07FA037CD (p2, c1, k60).
+1748350521: New connection from 172.19.0.1:58342 on port 1883.
+1748350521: New client connected from 172.19.0.1:58342 as auto-24ACB78E-F0BF-17E1-3C81-23243A9D225F (p2, c1, k60).
+1748350576: New connection from 172.19.0.1:36100 on port 1883.
+1748350576: New client connected from 172.19.0.1:36100 as auto-1540DBCC-ABAB-AB89-C932-34C18E166545 (p2, c1, k60).
+1748350576: Client auto-1540DBCC-ABAB-AB89-C932-34C18E166545 disconnected.
+1748350733: Client auto-24ACB78E-F0BF-17E1-3C81-23243A9D225F has exceeded timeout, disconnecting.
+1748352137: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748352245: Client auto-EB7A2404-FDD7-4FDE-5B40-B1A07FA037CD closed its connection.
+1748352246: mosquitto version 2.0.21 terminating
+1748352246: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748352433: mosquitto version 2.0.21 starting
+1748352433: Config loaded from /mosquitto/config/mosquitto.conf.
+1748352433: Opening ipv4 listen socket on port 1883.
+1748352433: Opening ipv6 listen socket on port 1883.
+1748352433: mosquitto version 2.0.21 running
+1748352511: mosquitto version 2.0.21 starting
+1748352511: Config loaded from /mosquitto/config/mosquitto.conf.
+1748352511: Opening ipv4 listen socket on port 1883.
+1748352511: Opening ipv6 listen socket on port 1883.
+1748352511: mosquitto version 2.0.21 running
+1748352532: mosquitto version 2.0.21 terminating
+1748352532: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748352754: mosquitto version 2.0.21 starting
+1748352754: Config loaded from /mosquitto/config/mosquitto.conf.
+1748352754: Opening ipv4 listen socket on port 1883.
+1748352754: Opening ipv6 listen socket on port 1883.
+1748352754: mosquitto version 2.0.21 running
+1748352754: New connection from 172.19.0.1:58676 on port 1883.
+1748352754: New client connected from 172.19.0.1:58676 as auto-609A6BDD-E19F-28D0-5488-3CFC235F3A43 (p2, c1, k60).
+1748353115: New connection from 172.19.0.1:39322 on port 1883.
+1748353115: New client connected from 172.19.0.1:39322 as auto-CE24A726-57A5-E049-5A34-950EA98BEE89 (p2, c1, k60).
+1748353145: Client auto-CE24A726-57A5-E049-5A34-950EA98BEE89 disconnected.
+1748353754: New connection from 172.19.0.1:44546 on port 1883.
+1748353754: New client connected from 172.19.0.1:44546 as auto-76B52668-FC65-A098-2BC6-58BF585726E5 (p2, c1, k60).
+1748353806: Client auto-76B52668-FC65-A098-2BC6-58BF585726E5 disconnected.
+1748354250: Client auto-609A6BDD-E19F-28D0-5488-3CFC235F3A43 closed its connection.
+1748354251: mosquitto version 2.0.21 terminating
+1748354251: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748366345: mosquitto version 2.0.21 starting
+1748366345: Config loaded from /mosquitto/config/mosquitto.conf.
+1748366345: Opening ipv4 listen socket on port 1883.
+1748366345: Opening ipv6 listen socket on port 1883.
+1748366345: mosquitto version 2.0.21 running
+1748366345: New connection from 172.20.0.1:35552 on port 1883.
+1748366345: New client connected from 172.20.0.1:35552 as auto-6D47C1F8-E50B-6307-4164-05CEFC738254 (p2, c1, k60).
+1748366527: New connection from 172.20.0.1:53742 on port 1883.
+1748366527: New client connected from 172.20.0.1:53742 as auto-99EDB365-8607-89F4-8445-25D7E145F8E3 (p2, c1, k60).
+1748366693: Client auto-99EDB365-8607-89F4-8445-25D7E145F8E3 disconnected.
+1748366994: Client auto-6D47C1F8-E50B-6307-4164-05CEFC738254 closed its connection.
+1748366995: mosquitto version 2.0.21 terminating
+1748366995: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748367025: mosquitto version 2.0.21 starting
+1748367025: Config loaded from /mosquitto/config/mosquitto.conf.
+1748367025: Opening ipv4 listen socket on port 1883.
+1748367025: Opening ipv6 listen socket on port 1883.
+1748367025: mosquitto version 2.0.21 running
+1748367026: New connection from 172.20.0.1:38186 on port 1883.
+1748367026: New client connected from 172.20.0.1:38186 as auto-28F497F8-DF7E-D75F-3AFF-60210E5EFA39 (p2, c1, k60).
+1748367429: New connection from 172.20.0.1:47556 on port 1883.
+1748367429: New client connected from 172.20.0.1:47556 as auto-00B987C9-0DA7-9DE7-80B9-2E1553CC0FBC (p2, c1, k60).
+1748367445: Client auto-00B987C9-0DA7-9DE7-80B9-2E1553CC0FBC disconnected.
+1748367490: New connection from 172.20.0.1:35554 on port 1883.
+1748367490: New client connected from 172.20.0.1:35554 as auto-47C287D3-A49F-D520-FDAB-621EB1050AFB (p2, c1, k60).
+1748367792: Client auto-28F497F8-DF7E-D75F-3AFF-60210E5EFA39 closed its connection.
+1748367792: mosquitto version 2.0.21 terminating
+1748367792: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748367854: mosquitto version 2.0.21 starting
+1748367854: Config loaded from /mosquitto/config/mosquitto.conf.
+1748367854: Opening ipv4 listen socket on port 1883.
+1748367854: Opening ipv6 listen socket on port 1883.
+1748367854: mosquitto version 2.0.21 running
+1748367855: New connection from 172.20.0.6:38155 on port 1883.
+1748367855: New client connected from 172.20.0.6:38155 as auto-F92865A4-C316-4999-CFD6-25C5D4D2837D (p2, c1, k60).
+1748367872: New connection from 172.20.0.1:37420 on port 1883.
+1748367872: New client connected from 172.20.0.1:37420 as auto-E0199011-571B-6EFF-9155-BFC4621B98B4 (p2, c1, k60).
+1748367901: Client auto-E0199011-571B-6EFF-9155-BFC4621B98B4 closed its connection.
+1748367902: New connection from 172.20.0.1:55480 on port 1883.
+1748367902: New client connected from 172.20.0.1:55480 as auto-54F12F0B-DD4B-F26A-A170-8FF02D70D0FC (p2, c1, k60).
+1748367908: Client auto-54F12F0B-DD4B-F26A-A170-8FF02D70D0FC closed its connection.
+1748367928: New connection from 172.20.0.1:38820 on port 1883.
+1748367928: New client connected from 172.20.0.1:38820 as auto-08F05E86-7735-2495-A1C5-3A1FAE99CFDD (p2, c1, k60).
+1748367948: Client auto-08F05E86-7735-2495-A1C5-3A1FAE99CFDD disconnected.
+1748368147: Client auto-F92865A4-C316-4999-CFD6-25C5D4D2837D closed its connection.
+1748368147: mosquitto version 2.0.21 terminating
+1748368147: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748368169: mosquitto version 2.0.21 starting
+1748368169: Config loaded from /mosquitto/config/mosquitto.conf.
+1748368169: Opening ipv4 listen socket on port 1883.
+1748368169: Opening ipv6 listen socket on port 1883.
+1748368169: mosquitto version 2.0.21 running
+1748368169: New connection from 172.20.0.6:57593 on port 1883.
+1748368169: New client connected from 172.20.0.6:57593 as auto-70A5942C-B190-D808-356A-8E7CA150A178 (p2, c1, k60).
+1748368228: Client auto-70A5942C-B190-D808-356A-8E7CA150A178 closed its connection.
+1748368229: mosquitto version 2.0.21 terminating
+1748368229: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748368258: mosquitto version 2.0.21 starting
+1748368258: Config loaded from /mosquitto/config/mosquitto.conf.
+1748368258: Opening ipv4 listen socket on port 1883.
+1748368258: Opening ipv6 listen socket on port 1883.
+1748368258: mosquitto version 2.0.21 running
+1748368259: New connection from 172.20.0.6:40843 on port 1883.
+1748368259: New client connected from 172.20.0.6:40843 as auto-1284177B-6A28-C85B-5914-1FF1863500D7 (p2, c1, k60).
+1748368285: New connection from 172.20.0.1:34202 on port 1883.
+1748368285: New client connected from 172.20.0.1:34202 as auto-7A642B5F-91E6-1131-9728-2FFCBE7FE328 (p2, c1, k60).
+1748368299: Client auto-7A642B5F-91E6-1131-9728-2FFCBE7FE328 disconnected.
+1748368754: Client auto-1284177B-6A28-C85B-5914-1FF1863500D7 closed its connection.
+1748368755: mosquitto version 2.0.21 terminating
+1748368755: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748368785: mosquitto version 2.0.21 starting
+1748368785: Config loaded from /mosquitto/config/mosquitto.conf.
+1748368785: Opening ipv4 listen socket on port 1883.
+1748368785: Opening ipv6 listen socket on port 1883.
+1748368785: mosquitto version 2.0.21 running
+1748368786: New connection from 172.20.0.6:42799 on port 1883.
+1748368786: New client connected from 172.20.0.6:42799 as auto-37261A7D-671B-060D-B03F-AA326B9664BE (p2, c1, k60).
+1748368803: New connection from 172.20.0.1:34484 on port 1883.
+1748368803: New client connected from 172.20.0.1:34484 as auto-7B5C1D10-7B50-DA99-CD95-4ED29D2A2A2A (p2, c1, k60).
+1748368828: Client auto-7B5C1D10-7B50-DA99-CD95-4ED29D2A2A2A disconnected.
+1748368920: Client auto-37261A7D-671B-060D-B03F-AA326B9664BE closed its connection.
+1748368920: mosquitto version 2.0.21 terminating
+1748368920: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748368967: mosquitto version 2.0.21 starting
+1748368967: Config loaded from /mosquitto/config/mosquitto.conf.
+1748368967: Opening ipv4 listen socket on port 1883.
+1748368967: Opening ipv6 listen socket on port 1883.
+1748368967: mosquitto version 2.0.21 running
+1748368967: New connection from 172.19.0.6:50103 on port 1883.
+1748368967: New client connected from 172.19.0.6:50103 as auto-C00E7799-8257-3933-100E-1E68D7AB5D2A (p2, c1, k60).
+1748369022: New connection from 172.19.0.1:46460 on port 1883.
+1748369022: New client connected from 172.19.0.1:46460 as auto-1F5E0B61-8534-A9CB-16E7-7FB390D17B2A (p2, c1, k60).
+1748369151: Client auto-C00E7799-8257-3933-100E-1E68D7AB5D2A closed its connection.
+1748369151: mosquitto version 2.0.21 terminating
+1748369151: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748369824: mosquitto version 2.0.21 starting
+1748369824: Config loaded from /mosquitto/config/mosquitto.conf.
+1748369824: Opening ipv4 listen socket on port 1883.
+1748369824: Opening ipv6 listen socket on port 1883.
+1748369824: mosquitto version 2.0.21 running
+1748369829: New connection from 172.19.0.5:57707 on port 1883.
+1748369829: New client connected from 172.19.0.5:57707 as auto-B6114990-2BA4-60F4-4A7F-736A3B5B3E6B (p2, c1, k60).
+1748369926: New connection from 172.19.0.1:37482 on port 1883.
+1748369926: New client connected from 172.19.0.1:37482 as auto-90437659-A57F-05E3-3360-37CEC4C3B897 (p2, c1, k60).
+1748369975: Client auto-90437659-A57F-05E3-3360-37CEC4C3B897 disconnected.
+1748370241: Client auto-B6114990-2BA4-60F4-4A7F-736A3B5B3E6B closed its connection.
+1748370242: mosquitto version 2.0.21 terminating
+1748370242: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748370271: mosquitto version 2.0.21 starting
+1748370271: Config loaded from /mosquitto/config/mosquitto.conf.
+1748370271: Opening ipv4 listen socket on port 1883.
+1748370271: Opening ipv6 listen socket on port 1883.
+1748370271: mosquitto version 2.0.21 running
+1748370272: New connection from 172.20.0.6:35119 on port 1883.
+1748370272: New client connected from 172.20.0.6:35119 as auto-133C670A-0FD5-F89F-AA8B-B41B077C5480 (p2, c1, k60).
+1748370303: Client auto-133C670A-0FD5-F89F-AA8B-B41B077C5480 closed its connection.
+1748370304: mosquitto version 2.0.21 terminating
+1748370304: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748370345: mosquitto version 2.0.21 starting
+1748370345: Config loaded from /mosquitto/config/mosquitto.conf.
+1748370345: Opening ipv4 listen socket on port 1883.
+1748370345: Opening ipv6 listen socket on port 1883.
+1748370345: mosquitto version 2.0.21 running
+1748370345: New connection from 172.20.0.1:52028 on port 1883.
+1748370345: New client connected from 172.20.0.1:52028 as auto-548C9249-3786-A5E7-9817-2817DD6C9427 (p2, c1, k60).
+1748370479: New connection from 172.20.0.1:57250 on port 1883.
+1748370479: New client connected from 172.20.0.1:57250 as auto-6D05EC19-94B0-5167-B3BF-9BCA7C9FFBC8 (p2, c1, k60).
+1748370567: Client auto-6D05EC19-94B0-5167-B3BF-9BCA7C9FFBC8 disconnected.
+1748370604: New connection from 172.20.0.1:33730 on port 1883.
+1748370604: New connection from 172.20.0.1:33736 on port 1883.
+1748370604: Client <unknown> disconnected due to protocol error.
+1748370604: Client <unknown> disconnected due to protocol error.
+1748370604: New connection from 172.20.0.1:33742 on port 1883.
+1748370604: Client <unknown> disconnected due to protocol error.
+1748370605: New connection from 172.20.0.1:44780 on port 1883.
+1748370605: New connection from 172.20.0.1:44792 on port 1883.
+1748370605: Client <unknown> disconnected due to protocol error.
+1748370610: Client <unknown> disconnected due to protocol error.
+1748370610: New connection from 172.20.0.1:44808 on port 1883.
+1748370610: Client <unknown> disconnected due to protocol error.
+1748370610: New connection from 172.20.0.1:44814 on port 1883.
+1748370610: Client <unknown> disconnected due to protocol error.
+1748370622: New connection from 172.20.0.1:42664 on port 1883.
+1748370622: Client <unknown> disconnected due to protocol error.
+1748370623: New connection from 172.20.0.1:42670 on port 1883.
+1748370623: Client <unknown> disconnected due to protocol error.
+1748370628: New connection from 172.20.0.1:43226 on port 1883.
+1748370628: Client <unknown> disconnected due to protocol error.
+1748370629: New connection from 172.20.0.1:43236 on port 1883.
+1748370629: Client <unknown> disconnected due to protocol error.
+1748370868: Client auto-548C9249-3786-A5E7-9817-2817DD6C9427 closed its connection.
+1748370868: mosquitto version 2.0.21 terminating
+1748370868: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748370935: mosquitto version 2.0.21 starting
+1748370935: Config loaded from /mosquitto/config/mosquitto.conf.
+1748370935: Opening ipv4 listen socket on port 1883.
+1748370935: Opening ipv6 listen socket on port 1883.
+1748370935: mosquitto version 2.0.21 running
+1748371049: New connection from 172.20.0.1:49094 on port 1883.
+1748371049: New client connected from 172.20.0.1:49094 as auto-7DEAD57C-AB9B-3E32-8776-7D8718F3A006 (p2, c1, k60).
+1748371062: Client auto-7DEAD57C-AB9B-3E32-8776-7D8718F3A006 disconnected.
+1748371132: New connection from 172.20.0.1:34840 on port 1883.
+1748371132: New client connected from 172.20.0.1:34840 as auto-BF74D50D-FF66-AB2A-2E3B-DE4E0EB3D0DA (p2, c1, k60).
+1748371173: New connection from 172.20.0.1:38106 on port 1883.
+1748371173: New client connected from 172.20.0.1:38106 as auto-89EF5928-370B-FEC8-5BFC-D3761104EE39 (p2, c1, k60).
+1748371195: Client auto-89EF5928-370B-FEC8-5BFC-D3761104EE39 disconnected.
+1748371540: mosquitto version 2.0.21 terminating
+1748371540: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748371600: mosquitto version 2.0.21 starting
+1748371600: Config loaded from /mosquitto/config/mosquitto.conf.
+1748371600: Opening ipv4 listen socket on port 1883.
+1748371600: Opening ipv6 listen socket on port 1883.
+1748371600: mosquitto version 2.0.21 running
+1748371653: New connection from 172.19.0.1:34462 on port 1883.
+1748371653: New client connected from 172.19.0.1:34462 as auto-A227FC00-042B-3471-1475-30A39CDB868B (p2, c1, k60).
+1748371712: Client auto-A227FC00-042B-3471-1475-30A39CDB868B disconnected.
+1748371829: mosquitto version 2.0.21 terminating
+1748371829: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748371856: mosquitto version 2.0.21 starting
+1748371856: Config loaded from /mosquitto/config/mosquitto.conf.
+1748371856: Opening ipv4 listen socket on port 1883.
+1748371856: Opening ipv6 listen socket on port 1883.
+1748371856: mosquitto version 2.0.21 running
+1748372617: mosquitto version 2.0.21 terminating
+1748372617: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748372697: mosquitto version 2.0.21 starting
+1748372697: Config loaded from /mosquitto/config/mosquitto.conf.
+1748372697: Opening ipv4 listen socket on port 1883.
+1748372697: Opening ipv6 listen socket on port 1883.
+1748372697: mosquitto version 2.0.21 running
+1748372729: New connection from 172.20.0.1:40936 on port 1883.
+1748372730: New client connected from 172.20.0.1:40936 as auto-24CD50AF-14FF-8CEB-0319-A2CBB79F4CAC (p2, c1, k60).
+1748372822: Client auto-24CD50AF-14FF-8CEB-0319-A2CBB79F4CAC disconnected.
+1748373651: mosquitto version 2.0.21 terminating
+1748373651: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748373703: mosquitto version 2.0.21 starting
+1748373703: Config loaded from /mosquitto/config/mosquitto.conf.
+1748373703: Opening ipv4 listen socket on port 1883.
+1748373703: Opening ipv6 listen socket on port 1883.
+1748373703: mosquitto version 2.0.21 running
+1748373718: New connection from 172.20.0.1:49816 on port 1883.
+1748373718: New client connected from 172.20.0.1:49816 as auto-8E057138-AEF2-B373-00BB-ACD963BD583B (p2, c1, k60).
+1748373828: mosquitto version 2.0.21 terminating
+1748373828: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1748376559: mosquitto version 2.0.21 starting
+1748376559: Config loaded from /mosquitto/config/mosquitto.conf.
+1748376559: Opening ipv4 listen socket on port 1883.
+1748376559: Opening ipv6 listen socket on port 1883.
+1748376559: mosquitto version 2.0.21 running
+1748376560: New connection from 172.19.0.6:42355 on port 1883.
+1748376560: New client connected from 172.19.0.6:42355 as auto-7574A4A6-2244-8534-EEF6-B9EB852E627D (p2, c1, k60).
+1748376784: New connection from 172.19.0.1:39992 on port 1883.
+1748376784: New client connected from 172.19.0.1:39992 as auto-6C387CD5-CAC5-03B3-23CB-62EC3481A6FB (p2, c1, k60).
+1748376808: Client auto-6C387CD5-CAC5-03B3-23CB-62EC3481A6FB disconnected.
+1748376974: Client auto-7574A4A6-2244-8534-EEF6-B9EB852E627D closed its connection.
+1748376975: mosquitto version 2.0.21 terminating
+1748376975: Saving in-memory database to /mosquitto/data//mosquitto.db.

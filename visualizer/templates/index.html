@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Temperature Visualizer with Chart</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg: #fff;
+      --text: #000;
+      --card-bg: #f9f9f9;
+    }
+
+    body.dark {
+      --bg: #121212;
+      --text: #f0f0f0;
+      --card-bg: #1e1e1e;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      padding: 20px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    #tempMeter {
+      width: 100%;
+      height: 30px;
+      background: #eee;
+      border-radius: 5px;
+      overflow: hidden;
+      margin: 1rem 0;
+    }
+
+    #tempFill {
+      height: 100%;
+      background: #4caf50;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    select, button {
+      padding: 6px 10px;
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .summary {
+      margin: 1rem 0;
+      padding: 1rem;
+      background: var(--card-bg);
+      border-radius: 8px;
+    }
+
+    .summary span {
+      display: inline-block;
+      margin-right: 20px;
+    }
+
+    #controls {
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Live Temperature Monitor</h1>
+
+  <div id="controls">
+    <label for="sensorSelect">Sensor:</label>
+    <select id="sensorSelect">
+      <option disabled selected>Loading...</option>
+    </select>
+
+    <label for="rangeSelect">History:</label>
+    <select id="rangeSelect">
+      <option value="20">Last 20</option>
+      <option value="50">Last 50</option>
+      <option value="100">Last 100</option>
+    </select>
+
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    <button onclick="downloadCSV()">Download Full Data (CSV)</button>
+  </div>
+
+  <div id="tempMeter">
+    <div id="tempFill"></div>
+  </div>
+
+  <div id="tempValue">Loading...</div>
+  <div>Last Updated: <span id="lastUpdated">--</span></div>
+
+  <div class="summary">
+    <strong>Summary:</strong>
+    <span id="minVal">Min: --</span>
+    <span id="maxVal">Max: --</span>
+    <span id="avgVal">Avg: --</span>
+  </div>
+
+  <canvas id="tempChart" width="600" height="300"></canvas>
+
+  <script>
+    const maxTemp = 100;
+    let selectedSensorId = null;
+    let chart = null;
+    let historySize = 20;
+    let currentData = [];
+
+    async function loadSensors() {
+      try {
+        const response = await fetch('/iotdata');
+        const sensorIds = await response.json();
+        const select = document.getElementById('sensorSelect');
+        select.innerHTML = '';
+
+        sensorIds.forEach(id => {
+          const option = document.createElement('option');
+          option.value = id;
+          option.textContent = id;
+          select.appendChild(option);
+        });
+
+        if (sensorIds.length > 0) {
+          selectedSensorId = sensorIds[0];
+          select.value = selectedSensorId;
+          fetchTemperature();
+          fetchHistoricalData();
+        }
+
+        select.addEventListener('change', () => {
+          selectedSensorId = select.value;
+          fetchTemperature();
+          fetchHistoricalData();
+        });
+
+        document.getElementById('rangeSelect').addEventListener('change', e => {
+          historySize = parseInt(e.target.value);
+          fetchHistoricalData();
+        });
+
+      } catch (err) {
+        document.getElementById('tempValue').textContent = 'Sensor load error';
+      }
+    }
+
+    async function fetchTemperature() {
+      if (!selectedSensorId) return;
+
+      try {
+        const response = await fetch(`/sensor/${selectedSensorId}/latest`);
+        const temp = await response.json();
+        const percent = Math.min((temp / maxTemp) * 100, 100);
+
+        document.getElementById('tempFill').style.width = percent + '%';
+        document.getElementById('tempValue').textContent = temp.toFixed(1) + ' °C';
+        document.getElementById('lastUpdated').textContent = new Date().toLocaleString();
+      } catch (e) {
+        document.getElementById('tempValue').textContent = 'Error';
+        document.getElementById('tempFill').style.width = '0%';
+        document.getElementById('lastUpdated').textContent = '--';
+      }
+    }
+
+    async function fetchHistoricalData() {
+      if (!selectedSensorId) return;
+
+      try {
+        const response = await fetch(`/sensor/${selectedSensorId}/history?limit=${historySize}`);
+        const data = await response.json();
+        currentData = data;
+
+        const temps = data.map(item => item.temperature);
+        const labels = data.map((_, i) => `#${i + 1}`);
+
+        const min = Math.min(...temps).toFixed(1);
+        const max = Math.max(...temps).toFixed(1);
+        const avg = (temps.reduce((a, b) => a + b) / temps.length).toFixed(1);
+
+        document.getElementById('minVal').textContent = `Min: ${min} °C`;
+        document.getElementById('maxVal').textContent = `Max: ${max} °C`;
+        document.getElementById('avgVal').textContent = `Avg: ${avg} °C`;
+
+        if (chart) chart.destroy();
+        const ctx = document.getElementById('tempChart').getContext('2d');
+        chart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: labels,
+            datasets: [{
+              label: `Temperature - ${selectedSensorId}`,
+              data: temps,
+              fill: false,
+              borderColor: 'rgb(75, 192, 192)',
+              tension: 0.2,
+              pointRadius: 3,
+              pointHoverRadius: 6
+            }]
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              tooltip: {
+                mode: 'index',
+                intersect: false
+              }
+            },
+            interaction: {
+              mode: 'nearest',
+              axis: 'x',
+              intersect: false
+            },
+            scales: {
+              y: {
+                suggestedMin: 0,
+                suggestedMax: maxTemp
+              }
+            }
+          }
+        });
+      } catch (e) {
+        console.error('Chart load failed:', e);
+      }
+    }
+
+    async function downloadCSV() {
+      if (!selectedSensorId) {
+        alert("Sensor not selected");
+        return;
+      }
+
+      try {
+        const response = await fetch(`/sensor/${selectedSensorId}/all`);
+        const data = await response.json();
+
+        if (!Array.isArray(data) || data.length === 0) {
+          alert("No data found for this sensor.");
+          return;
+        }
+
+        const rows = [
+          ['Reading No.', 'Temperature'],
+          ...data.map((d, i) => [i + 1, d.temperature != null ? d.temperature : ''])
+        ];
+
+        const csvContent = rows.map(row => row.join(',')).join('\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+
+        const link = document.createElement('a');
+        link.href = url;
+        link.setAttribute('download', `${selectedSensorId}_full_data.csv`);
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+      } catch (e) {
+        console.error("CSV download failed:", e);
+        alert("Failed to download CSV.");
+      }
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+
+    loadSensors();
+    setInterval(fetchTemperature, 5000);
+  </script>
+</body>
+</html>
+
